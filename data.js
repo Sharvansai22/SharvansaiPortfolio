@@ -1,0 +1,6 @@
+export const email = 'yss.sharvansai@gmail.com'
+export const github = 'https://github.com/Sharvansai22'
+export const linkedin = 'https://www.linkedin.com/in/sharvansai-yadavalli-088b5b383/'
+export const codechef = 'https://www.codechef.com/users/snu11cseai0379'
+// To show the Download Resume button: put resume.pdf in public/ and set '/resume.pdf'
+export const resume = ''
